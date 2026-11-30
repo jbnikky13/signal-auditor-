@@ -2,14 +2,14 @@
 
 📌 SUMMARY
 ────────────
-Signals: 100   •   Decided: 93
+Signals: 101   •   Decided: 94
 Open: 0   •   Excluded from performance: 7
 
 OUTCOMES
 ────────
 TP2 reached: 23
 TP1 → SL: 14
-TP1 only: 10
+TP1 only: 11
 SL first: 46
 Data gap: 2
 Price-feed mismatch (excluded): 2
@@ -17,24 +17,24 @@ No resolution within horizon: 3
 
 📈 SETTLEMENT
 ────────────
-TP1 before SL: 50.5%
-TP2 reached: 24.7%
-SL first: 49.5%
-Expectancy @ TP1: +0.09R / trade
+TP1 before SL: 51.1%
+TP2 reached: 24.5%
+SL first: 48.9%
+Expectancy @ TP1: +0.10R / trade
 Expectancy @ TP2: -0.10R / trade
-Total simulated R @ TP1: +8.12R
+Total simulated R @ TP1: +9.27R
 Total simulated R @ TP2: -8.04R
 
 🧾 PROVIDER DATA
 ────────────────
-Claimed 3D hit rate: 93/93 signals available
-Provider average: 61.0%
+Claimed 3D hit rate: 94/94 signals available
+Provider average: 60.8%
 
 🔎 DATA QUALITY
 ──────────────
-Missing score: 0/100
-Missing TP2: 0/100
-Missing claimed hit rate: 0/100
+Missing score: 0/101
+Missing TP2: 0/101
+Missing claimed hit rate: 0/101
 Excluded outcomes: 7
 
 📊 BREAKDOWNS
@@ -42,14 +42,14 @@ Excluded outcomes: 7
 
 By score band
 score_band  n  TP1_first%  TP2%  SL%  avgR(exit@TP1)
-       <65 34        41.2  17.6 58.8           -0.11
+       <65 35        42.9  17.1 57.1           -0.08
      65-69 42        54.8  31.0 45.2            0.18
      70-74 10        60.0  10.0 40.0            0.29
        75+  7        57.1  42.9 42.9            0.23
 
 By cross-market agreement
  xmkt  n  TP1_first%  TP2%  SL%  avgR(exit@TP1)
- 100% 27        63.0  37.0 37.0            0.35
+ 100% 28        64.3  35.7 35.7            0.38
 <100% 66        45.5  19.7 54.5           -0.02
 
 By batch
@@ -57,7 +57,7 @@ By batch
 AFTERNOON 38        47.4  23.7 52.6            0.02
   EVENING 40        57.5  30.0 42.5            0.24
   MORNING  6        66.7  33.3 33.3            0.44
-OVERNIGHT  9        22.2   0.0 77.8           -0.53
+OVERNIGHT 10        30.0   0.0 70.0           -0.36
 
 By symbol
      symbol  n  TP1_first%  TP2%   SL%  avgR(exit@TP1)
@@ -80,7 +80,7 @@ By symbol
 RUSSELL2000  3        66.7  33.3  33.3            0.43
         SPX  3        66.7  33.3  33.3            0.43
       UKOIL  5        80.0  20.0  20.0            0.72
-     USDCAD  5        80.0  20.0  20.0            0.72
+     USDCAD  6        83.3  16.7  16.7            0.79
      USDCHF  3       100.0  66.7   0.0            1.15
      USDJPY  1         0.0   0.0 100.0           -1.00
       USOIL  3        66.7  33.3  33.3            0.43
@@ -90,7 +90,7 @@ RUSSELL2000  3        66.7  33.3  33.3            0.43
 
 By direction
 direction  n  TP1_first%  TP2%  SL%  avgR(exit@TP1)
-      BUY 40        55.0  22.5 45.0            0.18
+      BUY 41        56.1  22.0 43.9            0.21
      SELL 53        47.2  26.4 52.8            0.02
 
 📎 Detailed results: audit-results.csv
