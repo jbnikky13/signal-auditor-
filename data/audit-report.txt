@@ -2,7 +2,7 @@
 
 📌 SUMMARY
 ────────────
-Signals: 101   •   Decided: 94
+Signals: 102   •   Decided: 95
 Open: 0   •   Excluded from performance: 7
 
 OUTCOMES
@@ -10,31 +10,31 @@ OUTCOMES
 TP2 reached: 23
 TP1 → SL: 15
 TP1 only: 10
-SL first: 46
+SL first: 47
 Data gap: 2
 Price-feed mismatch (excluded): 2
 No resolution within horizon: 3
 
 📈 SETTLEMENT
 ────────────
-TP1 before SL: 51.1%
-TP2 reached: 24.5%
-SL first: 48.9%
-Expectancy @ TP1: +0.10R / trade
-Expectancy @ TP2: -0.11R / trade
-Total simulated R @ TP1: +9.27R
-Total simulated R @ TP2: -9.04R
+TP1 before SL: 50.5%
+TP2 reached: 24.2%
+SL first: 49.5%
+Expectancy @ TP1: +0.09R / trade
+Expectancy @ TP2: -0.12R / trade
+Total simulated R @ TP1: +8.27R
+Total simulated R @ TP2: -10.04R
 
 🧾 PROVIDER DATA
 ────────────────
-Claimed 3D hit rate: 94/94 signals available
-Provider average: 60.8%
+Claimed 3D hit rate: 95/95 signals available
+Provider average: 60.7%
 
 🔎 DATA QUALITY
 ──────────────
-Missing score: 0/101
-Missing TP2: 0/101
-Missing claimed hit rate: 0/101
+Missing score: 0/102
+Missing TP2: 0/102
+Missing claimed hit rate: 0/102
 Excluded outcomes: 7
 
 📊 BREAKDOWNS
@@ -43,20 +43,20 @@ Excluded outcomes: 7
 By score band
 score_band  n  TP1_first%  TP2%  SL%  avgR(exit@TP1)
        <65 35        42.9  17.1 57.1           -0.08
-     65-69 42        54.8  31.0 45.2            0.18
+     65-69 43        53.5  30.2 46.5            0.15
      70-74 10        60.0  10.0 40.0            0.29
        75+  7        57.1  42.9 42.9            0.23
 
 By cross-market agreement
  xmkt  n  TP1_first%  TP2%  SL%  avgR(exit@TP1)
  100% 28        64.3  35.7 35.7            0.38
-<100% 66        45.5  19.7 54.5           -0.02
+<100% 67        44.8  19.4 55.2           -0.04
 
 By batch
     batch  n  TP1_first%  TP2%  SL%  avgR(exit@TP1)
 AFTERNOON 38        47.4  23.7 52.6            0.02
   EVENING 40        57.5  30.0 42.5            0.24
-  MORNING  6        66.7  33.3 33.3            0.44
+  MORNING  7        57.1  28.6 42.9            0.23
 OVERNIGHT 10        30.0   0.0 70.0           -0.36
 
 By symbol
@@ -75,7 +75,7 @@ By symbol
      GBPJPY  3        33.3  33.3  66.7           -0.28
      GBPUSD  2         0.0   0.0 100.0           -1.00
      NASDAQ  1         0.0   0.0 100.0           -1.00
-     NATGAS  7        57.1  28.6  42.9            0.23
+     NATGAS  8        50.0  25.0  50.0            0.07
      NZDUSD  5        60.0  40.0  40.0            0.29
 RUSSELL2000  3        66.7  33.3  33.3            0.43
         SPX  3        66.7  33.3  33.3            0.43
@@ -90,7 +90,7 @@ RUSSELL2000  3        66.7  33.3  33.3            0.43
 
 By direction
 direction  n  TP1_first%  TP2%  SL%  avgR(exit@TP1)
-      BUY 41        56.1  22.0 43.9            0.21
+      BUY 42        54.8  21.4 45.2            0.18
      SELL 53        47.2  26.4 52.8            0.02
 
 📎 Detailed results: audit-results.csv
