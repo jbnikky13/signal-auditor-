@@ -2,16 +2,15 @@
 
 📌 SUMMARY
 ────────────
-Signals: 105   •   Decided: 96
-Open: 2   •   Excluded from performance: 7
+Signals: 105   •   Decided: 98
+Open: 0   •   Excluded from performance: 7
 
 OUTCOMES
 ────────
-TP2 reached: 23
+TP2 reached: 24
 TP1 → SL: 15
 TP1 only: 10
-SL first: 48
-Still open: 2
+SL first: 49
 Data gap: 2
 Price-feed mismatch (excluded): 2
 No resolution within horizon: 3
@@ -19,17 +18,17 @@ No resolution within horizon: 3
 📈 SETTLEMENT
 ────────────
 TP1 before SL: 50.0%
-TP2 reached: 24.0%
+TP2 reached: 24.5%
 SL first: 50.0%
 Expectancy @ TP1: +0.08R / trade
-Expectancy @ TP2: -0.13R / trade
-Total simulated R @ TP1: +7.27R
-Total simulated R @ TP2: -11.04R
+Expectancy @ TP2: -0.11R / trade
+Total simulated R @ TP1: +7.51R
+Total simulated R @ TP2: -9.65R
 
 🧾 PROVIDER DATA
 ────────────────
-Claimed 3D hit rate: 96/96 signals available
-Provider average: 60.6%
+Claimed 3D hit rate: 98/98 signals available
+Provider average: 60.4%
 
 🔎 DATA QUALITY
 ──────────────
@@ -43,7 +42,7 @@ Excluded outcomes: 7
 
 By score band
 score_band  n  TP1_first%  TP2%  SL%  avgR(exit@TP1)
-       <65 36        41.7  16.7 58.3           -0.10
+       <65 38        42.1  18.4 57.9           -0.09
      65-69 43        53.5  30.2 46.5            0.15
      70-74 10        60.0  10.0 40.0            0.29
        75+  7        57.1  42.9 42.9            0.23
@@ -51,20 +50,20 @@ score_band  n  TP1_first%  TP2%  SL%  avgR(exit@TP1)
 By cross-market agreement
  xmkt  n  TP1_first%  TP2%  SL%  avgR(exit@TP1)
  100% 28        64.3  35.7 35.7            0.38
-<100% 68        44.1  19.1 55.9           -0.05
+<100% 70        44.3  20.0 55.7           -0.05
 
 By batch
     batch  n  TP1_first%  TP2%  SL%  avgR(exit@TP1)
 AFTERNOON 38        47.4  23.7 52.6            0.02
-  EVENING 41        56.1  29.3 43.9            0.21
-  MORNING  7        57.1  28.6 42.9            0.23
+  EVENING 42        57.1  31.0 42.9            0.23
+  MORNING  8        50.0  25.0 50.0            0.08
 OVERNIGHT 10        30.0   0.0 70.0           -0.36
 
 By symbol
      symbol  n  TP1_first%  TP2%   SL%  avgR(exit@TP1)
      AUDJPY  5        40.0  40.0  60.0           -0.13
      AUDUSD  2        50.0  50.0  50.0            0.08
-     CADJPY  4        50.0   0.0  50.0            0.06
+     CADJPY  5        60.0  20.0  40.0            0.30
      COPPER  5        40.0  20.0  60.0           -0.14
         DJI  1         0.0   0.0 100.0           -1.00
         DXY  4         0.0   0.0 100.0           -1.00
@@ -76,7 +75,7 @@ By symbol
      GBPJPY  3        33.3  33.3  66.7           -0.28
      GBPUSD  2         0.0   0.0 100.0           -1.00
      NASDAQ  1         0.0   0.0 100.0           -1.00
-     NATGAS  8        50.0  25.0  50.0            0.07
+     NATGAS  9        44.4  22.2  55.6           -0.04
      NZDUSD  5        60.0  40.0  40.0            0.29
 RUSSELL2000  3        66.7  33.3  33.3            0.43
         SPX  3        66.7  33.3  33.3            0.43
@@ -91,7 +90,7 @@ RUSSELL2000  3        66.7  33.3  33.3            0.43
 
 By direction
 direction  n  TP1_first%  TP2%  SL%  avgR(exit@TP1)
-      BUY 43        53.5  20.9 46.5            0.15
+      BUY 45        53.3  22.2 46.7            0.15
      SELL 53        47.2  26.4 52.8            0.02
 
 📎 Detailed results: audit-results.csv
