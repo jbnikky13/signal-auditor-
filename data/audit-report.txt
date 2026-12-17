@@ -8,8 +8,8 @@ Open: 0   •   Excluded from performance: 8
 OUTCOMES
 ────────
 TP2 reached: 28
-TP1 → SL: 16
-TP1 only: 11
+TP1 → SL: 17
+TP1 only: 10
 SL first: 53
 Data gap: 2
 Price-feed mismatch (excluded): 2
@@ -21,9 +21,9 @@ TP1 before SL: 50.9%
 TP2 reached: 25.9%
 SL first: 49.1%
 Expectancy @ TP1: +0.10R / trade
-Expectancy @ TP2: -0.06R / trade
+Expectancy @ TP2: -0.07R / trade
 Total simulated R @ TP1: +10.41R
-Total simulated R @ TP2: -5.66R
+Total simulated R @ TP2: -6.66R
 
 🧾 PROVIDER DATA
 ────────────────
