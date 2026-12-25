@@ -24,7 +24,7 @@ YAHOO_MAP = {
     "DXY": "DX-Y.NYB", "US30": "YM=F", "NAS100": "NQ=F", "SPX500": "ES=F",
     # Names MercuryEdge actually sends. Without these they fell through to
     # f"{SYM}=X" (e.g. "VIX=X"), which Yahoo has no candles for.
-    "VIX": "^VIX", "SPX": "^GSPC", "NASDAQ": "^NDX", "DJI": "^DJI",
+    "VIX": "^VIX", "SPX": "^GSPC", "NASDAQ": "^IXIC", "DJI": "^DJI",
 }
 # Price units per "pip" for non-FX symbols
 PIP = {"NATGAS": 0.001, "USOIL": 0.01, "UKOIL": 0.01, "XAUUSD": 0.1,
