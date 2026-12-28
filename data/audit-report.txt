@@ -2,8 +2,8 @@
 
 📌 SUMMARY
 ────────────
-Signals: 122   •   Decided: 114
-Open: 0   •   Excluded from performance: 8
+Signals: 123   •   Decided: 114
+Open: 1   •   Excluded from performance: 8
 
 OUTCOMES
 ────────
@@ -11,6 +11,7 @@ TP2 reached: 29
 TP1 → SL: 18
 TP1 only: 11
 SL first: 56
+Still open: 1
 Data gap: 2
 Price-feed mismatch (excluded): 2
 No resolution within horizon: 4
@@ -32,9 +33,9 @@ Provider average: 58.6%
 
 🔎 DATA QUALITY
 ──────────────
-Missing score: 0/122
-Missing TP2: 0/122
-Missing claimed hit rate: 0/122
+Missing score: 0/123
+Missing TP2: 0/123
+Missing claimed hit rate: 0/123
 Excluded outcomes: 8
 
 📊 BREAKDOWNS
