@@ -2,34 +2,33 @@
 
 📌 SUMMARY
 ────────────
-Signals: 123   •   Decided: 114
-Open: 1   •   Excluded from performance: 8
+Signals: 123   •   Decided: 115
+Open: 0   •   Excluded from performance: 8
 
 OUTCOMES
 ────────
 TP2 reached: 29
 TP1 → SL: 18
 TP1 only: 11
-SL first: 56
-Still open: 1
+SL first: 57
 Data gap: 2
 Price-feed mismatch (excluded): 2
 No resolution within horizon: 4
 
 📈 SETTLEMENT
 ────────────
-TP1 before SL: 50.9%
-TP2 reached: 25.4%
-SL first: 49.1%
+TP1 before SL: 50.4%
+TP2 reached: 25.2%
+SL first: 49.6%
 Expectancy @ TP1: +0.09R / trade
-Expectancy @ TP2: -0.08R / trade
-Total simulated R @ TP1: +10.79R
-Total simulated R @ TP2: -8.41R
+Expectancy @ TP2: -0.09R / trade
+Total simulated R @ TP1: +9.79R
+Total simulated R @ TP2: -9.41R
 
 🧾 PROVIDER DATA
 ────────────────
-Claimed 3D hit rate: 114/114 signals available
-Provider average: 58.6%
+Claimed 3D hit rate: 115/115 signals available
+Provider average: 58.5%
 
 🔎 DATA QUALITY
 ──────────────
@@ -44,20 +43,20 @@ Excluded outcomes: 8
 By score band
 score_band  n  TP1_first%  TP2%  SL%  avgR(exit@TP1)
        <65 49        42.9  18.4 57.1           -0.08
-     65-69 46        54.3  30.4 45.7            0.17
+     65-69 47        53.2  29.8 46.8            0.14
      70-74 12        66.7  25.0 33.3            0.43
        75+  7        57.1  42.9 42.9            0.23
 
 By cross-market agreement
  xmkt  n  TP1_first%  TP2%  SL%  avgR(exit@TP1)
- 100% 36        66.7  41.7 33.3            0.43
+ 100% 37        64.9  40.5 35.1            0.40
 <100% 78        43.6  17.9 56.4           -0.06
 
 By batch
     batch  n  TP1_first%  TP2%  SL%  avgR(exit@TP1)
 AFTERNOON 46        52.2  26.1 47.8            0.12
   EVENING 43        55.8  30.2 44.2            0.20
-  MORNING 10        40.0  20.0 60.0           -0.14
+  MORNING 11        36.4  18.2 63.6           -0.22
 OVERNIGHT 15        40.0  13.3 60.0           -0.14
 
 By symbol
@@ -87,12 +86,12 @@ RUSSELL2000  3        66.7  33.3  33.3            0.43
       USOIL  3        66.7  33.3  33.3            0.43
         VIX  4        25.0   0.0  75.0           -0.46
      XAGUSD  6        33.3  16.7  66.7           -0.28
-     XAUUSD  5        80.0  60.0  20.0            0.72
+     XAUUSD  6        66.7  50.0  33.3            0.43
 
 By direction
 direction  n  TP1_first%  TP2%  SL%  avgR(exit@TP1)
       BUY 52        51.9  25.0 48.1            0.12
-     SELL 62        50.0  25.8 50.0            0.08
+     SELL 63        49.2  25.4 50.8            0.06
 
 📎 Detailed results: audit-results.csv
 
